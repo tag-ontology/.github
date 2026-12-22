@@ -29,10 +29,10 @@
 
 | 저장소 | 역할 | 배포처 |
 | --- | --- | --- |
-| [`obsidian-tag-ontology`](https://github.com/NamhyeonKo/obsidian-tag-ontology) | Obsidian 플러그인 (데스크톱·모바일) — 시각적 태그 사전 사이드바 및 6가지 인터랙티브 그래프 뷰 | [Obsidian 커뮤니티 플러그인](https://community.obsidian.md/plugins/tag-ontology) |
-| [`vscode-tag-ontology`](https://github.com/NamhyeonKo/vscode-tag-ontology) | VS Code / Cursor 확장 — 프로젝트 문서 및 연결된 Obsidian 볼트 탐색 | [Open VSX](https://open-vsx.org/extension/namhyeonko/tag-ontology) · [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology) |
-| [`tag-ontology`](https://github.com/NamhyeonKo/tag-ontology) | 공유 코어 라이브러리, 결정론적 CLI (`tag-ontology`), 브라우저 그래프 엔진 (`@tag-ontology/ui`) | [npm `tag-ontology`](https://www.npmjs.com/package/tag-ontology) · [`@tag-ontology/ui`](https://www.npmjs.com/package/@tag-ontology/ui) |
-| [`tag-ontology-wiki`](https://github.com/NamhyeonKo/tag-ontology-wiki) | **TOW** — Claude Code · Codex · Google Antigravity용 원문 보존 에이전트 스킬 12종 | [설치 가이드](https://tag-ontology.github.io/docs/tow/installation/?lang=ko) |
+| [`obsidian-tag-ontology`](https://github.com/tag-ontology/obsidian-tag-ontology) | Obsidian 플러그인 (데스크톱·모바일) — 시각적 태그 사전 사이드바 및 6가지 인터랙티브 그래프 뷰 | [Obsidian 커뮤니티 플러그인](https://community.obsidian.md/plugins/tag-ontology) |
+| [`vscode-tag-ontology`](https://github.com/tag-ontology/vscode-tag-ontology) | VS Code / Cursor 확장 — 프로젝트 문서 및 연결된 Obsidian 볼트 탐색 | [Open VSX](https://open-vsx.org/extension/namhyeonko/tag-ontology) · [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology) |
+| [`tag-ontology`](https://github.com/tag-ontology/tag-ontology) | 공유 코어 라이브러리, 결정론적 CLI (`tag-ontology`), 브라우저 그래프 엔진 (`@tag-ontology/ui`) | [npm `tag-ontology`](https://www.npmjs.com/package/tag-ontology) · [`@tag-ontology/ui`](https://www.npmjs.com/package/@tag-ontology/ui) |
+| [`tag-ontology-wiki`](https://github.com/tag-ontology/tag-ontology-wiki) | **TOW** — Claude Code · Codex · Google Antigravity용 원문 보존 에이전트 스킬 12종 | [설치 가이드](https://tag-ontology.github.io/docs/tow/installation/?lang=ko) |
 | [`tag-ontology.github.io`](https://github.com/tag-ontology/tag-ontology.github.io) | 공식 생태계 웹사이트, 통합 문서 허브, 배포 추세 대시보드 | [tag-ontology.github.io](https://tag-ontology.github.io/?lang=ko) |
 
 ---
@@ -62,15 +62,15 @@ Agentic RAG는 반복 탐색과 원문 열기라는 올바른 방향으로 움�
 
 세컨드 브레인과 RAG의 차이는 **누가 색인을 만들고 읽느냐**뿐입니다. 태그 사전이 SKOS 스타일 관계(`broader`, `related`, `aliases`, `facet`)를 담은 일반 JSON 파일이기 때문에 사람과 AI 에이전트가 완전히 같은 지도를 공유합니다.
 
-- **사람**은 [Obsidian](https://github.com/NamhyeonKo/obsidian-tag-ontology)과 [VS Code](https://github.com/NamhyeonKo/vscode-tag-ontology)에서 개념 계층을 시각적으로 탐색하고 편집합니다.
-- **AI 에이전트**는 [TOW (`tag-ontology-wiki`)](https://github.com/NamhyeonKo/tag-ontology-wiki)를 통해 태그 카탈로그를 읽고, 하위 포함과 `AND`/`OR`/`NOT` 결정론적 질의를 실행한 뒤 후보 메타데이터를 확인하고 필요한 원문만 통째로 엽니다.
+- **사람**은 [Obsidian](https://github.com/tag-ontology/obsidian-tag-ontology)과 [VS Code](https://github.com/tag-ontology/vscode-tag-ontology)에서 개념 계층을 시각적으로 탐색하고 편집합니다.
+- **AI 에이전트**는 [TOW (`tag-ontology-wiki`)](https://github.com/tag-ontology/tag-ontology-wiki)를 통해 태그 카탈로그를 읽고, 하위 포함과 `AND`/`OR`/`NOT` 결정론적 질의를 실행한 뒤 후보 메타데이터를 확인하고 필요한 원문만 통째로 엽니다.
 
 ### 4. 다섯 가지 설계 원칙
 
 1. **원문은 건드리지 않습니다.** 색인은 메타데이터와 사전 JSON에만 남습니다. 프로젝트 원문을 건드리고 싶지 않다면 `.tow/` 오버레이로 같은 일을 합니다.
 2. **집합 연산은 결정론적 엔진이 합니다.** 모델은 개념을 고르고 제안할 뿐, 하위 포함과 불리언 질의 결과는 코드가 정확히 결정합니다.
 3. **어휘의 주인은 사람입니다.** AI가 태그와 사전 수정을 제안하고, 사람은 시각적 그래프 도구를 통해 검토하고 승인합니다.
-4. **같은 질의는 어디서나 같은 결과를 냅니다.** Obsidian, VS Code, CLI, TOW가 모두 하나의 [`tag-ontology`](https://github.com/NamhyeonKo/tag-ontology) 코어를 써서 결과가 달라지지 않습니다.
+4. **같은 질의는 어디서나 같은 결과를 냅니다.** Obsidian, VS Code, CLI, TOW가 모두 하나의 [`tag-ontology`](https://github.com/tag-ontology/tag-ontology) 코어를 써서 결과가 달라지지 않습니다.
 5. **본문 검색 폴백과 공존합니다.** 개념 지도가 1차 탐색 경로가 되고, 지엽적인 사실은 기존 본문 검색(`rg`, BM25, 기본 검색)으로 언제든 찾을 수 있습니다.
 
 ---
