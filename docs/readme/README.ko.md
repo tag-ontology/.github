@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tag-ontology.github.io/?lang=ko">
-    <img src="https://tag-ontology.github.io/assets/banner.png" alt="Tag Ontology — 본문이 아니라 지도를 색인합니다." width="100%">
+    <img src="https://tag-ontology.github.io/assets/banner.png" alt="Tag Ontology — 사람과 AI가 같은 색인으로, 답 조각이 아니라 읽을 책을 찾습니다." width="100%">
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 
 # Tag Ontology
 
-> **본문이 아니라 지도를 색인합니다.**
+> **사람과 AI가 같은 색인으로, 답 조각이 아니라 읽을 책을 찾습니다.**
 >
 > 문서 본문을 청크로 잘라 임베딩하는 대신 개념 태그·별칭·설명·계층이라는 **지도**만 일반 JSON 사전에 색인합니다. 사람과 AI 에이전트가 같은 지도를 따라 원문을 그대로 탐색합니다.
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 철학: 본문이 아니라 지도를 색인합니다
+## 철학
 
 ### 1. 문제: RAG는 조각을 꺼내지만 구조를 잃습니다
 
