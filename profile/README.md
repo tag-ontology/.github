@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tag-ontology.github.io/">
-    <img src="https://tag-ontology.github.io/assets/banner.png" alt="Tag Ontology — Index the map, not the text." width="100%">
+    <img src="https://tag-ontology.github.io/assets/banner.png" alt="Tag Ontology — One index for people and AI to find the right book, not a snippet." width="100%">
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 
 # Tag Ontology
 
-> **Index the map, not the text.**
+> **One index for people and AI to find the right book, not a snippet.**
 >
 > Instead of chunking and embedding document bodies, Tag Ontology indexes only the **map** (concept tags, aliases, descriptions, and their hierarchy) in a plain JSON dictionary so both humans and AI agents can explore original documents intact.
 
@@ -37,7 +37,7 @@ Every tool in the ecosystem reads the same plain JSON dictionary (`tow/tag-dicti
 
 ---
 
-## Philosophy: Index the Map, Not the Text
+## Philosophy
 
 ### 1. The problem: RAG retrieves fragments, not structure
 
