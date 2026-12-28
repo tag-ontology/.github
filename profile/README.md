@@ -32,7 +32,7 @@ Every tool in the ecosystem reads the same plain JSON dictionary (`tow/tag-dicti
 | [`obsidian-tag-ontology`](https://github.com/tag-ontology/obsidian-tag-ontology) | Obsidian plugin (desktop & mobile) with visual dictionary sidebar and 6 interactive graph modes | [Obsidian Community Plugins](https://community.obsidian.md/plugins/tag-ontology) |
 | [`vscode-tag-ontology`](https://github.com/tag-ontology/vscode-tag-ontology) | VS Code / Cursor extension for project docs and connected Obsidian vaults | [Open VSX](https://open-vsx.org/extension/namhyeonko/tag-ontology) · [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology) |
 | [`tag-ontology`](https://github.com/tag-ontology/tag-ontology) | Shared core library, deterministic CLI (`tag-ontology`), and browser graph engine (`@tag-ontology/ui`) | [npm `tag-ontology`](https://www.npmjs.com/package/tag-ontology) · [`@tag-ontology/ui`](https://www.npmjs.com/package/@tag-ontology/ui) |
-| [`tag-ontology-wiki`](https://github.com/tag-ontology/tag-ontology-wiki) | **TOW** — 12 content-preserving agent skills for Claude Code, Codex, and Google Antigravity | [Install Guide](https://tag-ontology.github.io/docs/tow/installation/) |
+| [`tag-ontology-wiki`](https://github.com/tag-ontology/tag-ontology-wiki) | **TOW** — agent skills and the `tow` command that keep the tags and frontmatter of notes in order, for Claude Code, Codex, and Google Antigravity | [Install Guide](https://tag-ontology.github.io/docs/tow/installation/) |
 | [`tag-ontology.github.io`](https://github.com/tag-ontology/tag-ontology.github.io) | Official ecosystem website, unified documentation hub, and live distribution trends | [tag-ontology.github.io](https://tag-ontology.github.io/) |
 
 ---
