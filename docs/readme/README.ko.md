@@ -32,7 +32,7 @@
 | [`obsidian-tag-ontology`](https://github.com/tag-ontology/obsidian-tag-ontology) | Obsidian 플러그인 (데스크톱·모바일) — 시각적 태그 사전 사이드바 및 6가지 인터랙티브 그래프 뷰 | [Obsidian 커뮤니티 플러그인](https://community.obsidian.md/plugins/tag-ontology) |
 | [`vscode-tag-ontology`](https://github.com/tag-ontology/vscode-tag-ontology) | VS Code / Cursor 확장 — 프로젝트 문서 및 연결된 Obsidian 볼트 탐색 | [Open VSX](https://open-vsx.org/extension/namhyeonko/tag-ontology) · [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology) |
 | [`tag-ontology`](https://github.com/tag-ontology/tag-ontology) | 공유 코어 라이브러리, 결정론적 CLI (`tag-ontology`), 브라우저 그래프 엔진 (`@tag-ontology/ui`) | [npm `tag-ontology`](https://www.npmjs.com/package/tag-ontology) · [`@tag-ontology/ui`](https://www.npmjs.com/package/@tag-ontology/ui) |
-| [`tag-ontology-wiki`](https://github.com/tag-ontology/tag-ontology-wiki) | **TOW** — Claude Code · Codex · Google Antigravity용 원문 보존 에이전트 스킬 12종 | [설치 가이드](https://tag-ontology.github.io/docs/tow/installation/?lang=ko) |
+| [`tag-ontology-wiki`](https://github.com/tag-ontology/tag-ontology-wiki) | **TOW** — Claude Code · Codex · Google Antigravity에서 노트의 태그와 frontmatter를 관리하는 스킬과 `tow` 명령 | [설치 가이드](https://tag-ontology.github.io/docs/tow/installation/?lang=ko) |
 | [`tag-ontology.github.io`](https://github.com/tag-ontology/tag-ontology.github.io) | 공식 생태계 웹사이트, 통합 문서 허브, 배포 추세 대시보드 | [tag-ontology.github.io](https://tag-ontology.github.io/?lang=ko) |
 
 ---
